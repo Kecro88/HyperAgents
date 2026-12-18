@@ -4,7 +4,7 @@ tqdm==4.67.1
 backoff==2.2.1
 matplotlib==3.10.3
 docker==7.1.0
-datasets==3.6.0
+datasets==5.0.1
 GitPython==3.1.44
 litellm==1.74.9
 pandas==2.3.2
